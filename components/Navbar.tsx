@@ -13,6 +13,7 @@ import { Menu } from 'lucide-react';
 import { usePathname } from 'next/navigation';
 import { ROUTES } from '@/constants/nav-routes';
 import { cn } from '@/lib/utils';
+import { CONTACTS, whatsappUrl } from '@/constants/contacts';
 
 export default function Navbar() {
   const pathname = usePathname();
@@ -54,6 +55,20 @@ export default function Navbar() {
             );
           })}
         </nav>
+
+        <Button
+          asChild
+          size="lg"
+          variant="outline"
+          className="rounded-full border-2 border-white bg-transparent px-4 md:px-6 py-4 text-xs md:text-sm font-semibold tracking-widest text-white transition-all hover:bg-white hover:text-black flex justify-center items-center gap-2 text-center"
+        >
+          <Link href={whatsappUrl()} target="_blank" rel="noopener noreferrer">
+            <svg className="w-5 h-5">
+              <use href="/svgs/sprite.svg#whatsapp"></use>
+            </svg>
+            {CONTACTS.phoneNumber.label}
+          </Link>
+        </Button>
 
         {/* Mobile navbar */}
         <div className="md:hidden">
