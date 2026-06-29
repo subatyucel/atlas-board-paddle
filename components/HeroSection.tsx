@@ -15,9 +15,9 @@ export default function HeroSection() {
           priority
           className="object-cover object-center"
           sizes="100vw"
-          quality="85"
+          quality="75"
         />
-        <div className="absolute inset-0 bg-black/45" />
+        <div className="absolute inset-0 bg-black/40" />
       </div>
 
       {/* content */}
