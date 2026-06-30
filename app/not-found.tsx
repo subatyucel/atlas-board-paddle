@@ -1,4 +1,4 @@
-import BgImage from '@/components/ui/background-image';
+import BgImage from '@/components/BgImage';
 import { Button } from '@/components/ui/button';
 import { ArrowLeft } from 'lucide-react';
 import Link from 'next/link';
