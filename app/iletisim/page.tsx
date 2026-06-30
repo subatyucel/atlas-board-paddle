@@ -5,7 +5,7 @@ import { Phone } from 'lucide-react';
 
 export default function ContactPage() {
   return (
-    <section className="relative flex min-h-screen w-full items-center justify-center overflow-hidden pt-20">
+    <section className="relative flex min-h-screen w-full items-center justify-center overflow-hidden pt-10">
       <BgImage
         imageClass="scale-105 blur-sm opacity-80"
         overlayClass="bg-black/60"
