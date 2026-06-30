@@ -3,6 +3,7 @@
 import Link from 'next/link';
 import {
   Sheet,
+  SheetClose,
   SheetContent,
   SheetDescription,
   SheetTitle,
@@ -86,7 +87,12 @@ export default function Navbar() {
 
             <SheetContent
               side="right"
-              className="flex flex-col items-center justify-center"
+              className={cn(
+                'flex flex-col pt-16 items-center justify-center',
+                'border-l border-white/10',
+                'bg-zinc-950/75 backdrop-blur-md',
+                'text-white',
+              )}
             >
               <div className="sr-only">
                 <SheetTitle>Gezinme Menüsü</SheetTitle>
@@ -100,18 +106,19 @@ export default function Navbar() {
                   const isActive = pathname === route.href;
 
                   return (
-                    <Link
-                      key={route.href}
-                      href={route.href}
-                      className={cn(
-                        'text-lg transition-colors hover:text-foreground',
-                        isActive
-                          ? 'text-foreground font-bold underline decoration-2 underline-offset-8'
-                          : 'font-medium text-foreground/80',
-                      )}
-                    >
-                      {route.label}
-                    </Link>
+                    <SheetClose asChild key={route.href}>
+                      <Link
+                        href={route.href}
+                        className={cn(
+                          'text-lg transition-colors text-white',
+                          isActive
+                            ? 'text-white font-bold underline decoration-2 underline-offset-8'
+                            : 'font-medium text-white/80',
+                        )}
+                      >
+                        {route.label}
+                      </Link>
+                    </SheetClose>
                   );
                 })}
               </div>
