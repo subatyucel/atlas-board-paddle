@@ -1,5 +1,5 @@
-import BgImage from '@/components/ui/background-image';
-import ContactCard from '@/components/ui/contact-card';
+import BgImage from '@/components/BgImage';
+import ContactCard from '@/components/ContactCard';
 import { CONTACTS, whatsappUrl } from '@/constants/contacts';
 import { Phone } from 'lucide-react';
 

@@ -1,7 +1,7 @@
 import { Button } from './ui/button';
 import Link from 'next/link';
 import { ArrowLeft } from 'lucide-react';
-import BgImage from './ui/background-image';
+import BgImage from './BgImage';
 
 export default function ComingSoon({ pageName }: { pageName: string }) {
   return (

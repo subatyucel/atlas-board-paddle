@@ -4,7 +4,7 @@ import {
   AccordionItem,
   AccordionTrigger,
 } from '@/components/ui/accordion';
-import BgImage from '@/components/ui/background-image';
+import BgImage from '@/components/BgImage';
 import { faq } from '@/constants/faq';
 
 export default function FaqPage() {
