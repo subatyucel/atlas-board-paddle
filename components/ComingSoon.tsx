@@ -1,23 +1,17 @@
-import Image from 'next/image';
 import { Button } from './ui/button';
 import Link from 'next/link';
 import { ArrowLeft } from 'lucide-react';
+import BgImage from './ui/background-image';
 
 export default function ComingSoon({ pageName }: { pageName: string }) {
   return (
     <section className="relative flex min-h-screen w-full items-center justify-center overflow-hidden">
       {/* Background */}
-      <div className="absolute inset-0 z-0">
-        <Image
-          src="/images/hero-bg-2.jpg"
-          alt="Atlas Board Paddle"
-          fill
-          priority
-          className="object-cover object-center scale-105 blur-md"
-          quality={60}
-        />
-        <div className="absolute inset-0 bg-black/50" />
-      </div>
+      <BgImage
+        quality={60}
+        imageClass="scale-105 blur-sm opacity-80"
+        overlayClass="bg-black/60"
+      />
 
       <div className="relative z-10 flex flex-col items-center text-center text-white px-4 max-w-xl">
         <span className="text-xs font-semibold tracking-[0.3em] uppercase text-white/60 bg-white/10 px-4 py-1.5 rounded-full backdrop-blur-sm border border-white/10">
