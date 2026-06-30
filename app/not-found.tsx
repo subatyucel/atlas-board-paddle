@@ -7,7 +7,7 @@ export default function NotFound({ pageName = 'Bulunamadı' }) {
   return (
     <section className="relative flex min-h-screen w-full items-center justify-center overflow-hidden pt-10">
       <BgImage
-        quality={60}
+        quality={50}
         imageClass="scale-105 blur-sm opacity-80"
         overlayClass="bg-black/60"
       />
