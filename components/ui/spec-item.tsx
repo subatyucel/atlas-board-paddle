@@ -19,14 +19,16 @@ export default function SpecItem({
   return (
     <div
       className={cn(
-        'flex items-center gap-3 rounded-xl bg-white/5 p-4 border border-white/5',
+        'flex items-center gap-2 sm:gap-3 rounded-xl bg-white/5 p-3 sm:p-4 border border-white/5',
         className,
       )}
     >
       <div className="shrink-0">{icon}</div>
 
-      <div className="flex flex-col overflow-hidden">
-        <span className="text-xs font-light text-white/50">{label}</span>
+      <div className="flex flex-col overflow-hidden min-w-0">
+        <span className="text-[10px] sm:text-xs font-light text-white/50">
+          {label}
+        </span>
 
         <span
           className={cn(
