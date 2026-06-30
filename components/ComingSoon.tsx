@@ -8,7 +8,7 @@ export default function ComingSoon({ pageName }: { pageName: string }) {
     <section className="relative flex min-h-screen w-full items-center justify-center overflow-hidden">
       {/* Background */}
       <BgImage
-        quality={60}
+        quality={50}
         imageClass="scale-105 blur-sm opacity-80"
         overlayClass="bg-black/60"
       />
