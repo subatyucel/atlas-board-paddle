@@ -1,44 +1,27 @@
-import BgImage from '@/components/BgImage';
-import { Button } from '@/components/ui/button';
+import PageHeader from '@/components/PageHeader';
+import PageSectionContainer from '@/components/PageSectionContainer';
+import CtaButton from '@/components/ui/cta-button';
 import { ArrowLeft } from 'lucide-react';
-import Link from 'next/link';
 
-export default function NotFound({ pageName = 'Bulunamadı' }) {
+export default function NotFound() {
   return (
-    <section className="relative flex min-h-screen w-full items-center justify-center overflow-hidden pt-10">
-      <BgImage
-        quality={50}
-        imageClass="scale-105 blur-sm opacity-80"
-        overlayClass="bg-black/60"
+    <PageSectionContainer
+      bgImageProps={{
+        imageClass: 'scale-105 blur-sm opacity-80',
+        overlayClass: 'bg-black/60',
+        quality: 50,
+      }}
+    >
+      <PageHeader
+        tagline="Bulunamadı"
+        title="Sayfa Bulunamadı"
+        description="Aradığınız sayfa kaldırılmış veya hatalı bir linke tıkladınız."
       />
 
-      <div className="relative z-10 flex flex-col items-center text-center text-white px-4 max-w-xl">
-        <span className="text-xs font-semibold tracking-[0.3em] uppercase text-white/60 bg-white/10 px-4 py-1.5 rounded-full backdrop-blur-sm border border-white/10">
-          {pageName}
-        </span>
-
-        <h1 className="mt-8 font-playfair text-4xl md:text-6xl font-bold uppercase tracking-wider drop-shadow-lg">
-          Sayfa Bulunamadı
-        </h1>
-
-        <div className="w-16 h-0.5 bg-white/30 my-6 rounded-full" />
-
-        <p className="text-base md:text-lg font-light text-white/80 leading-relaxed text-balance drop-shadow-md">
-          Aradığınız sayfa kaldırılmış veya hatalı bir linke tıkladınız.
-        </p>
-
-        <Button
-          asChild
-          size="lg"
-          variant="outline"
-          className="mt-10 rounded-full border border-white/20 bg-white/5 px-8 py-6 text-sm font-semibold uppercase tracking-widest text-white transition-all hover:bg-white hover:text-black cursor-pointer group"
-        >
-          <Link href="/">
-            <ArrowLeft className="mr-2 h-4 w-4 transition-transform group-hover:-translate-x-1" />
-            Anasayfaya Dön
-          </Link>
-        </Button>
-      </div>
-    </section>
+      <CtaButton href="/" target="_self">
+        <ArrowLeft />
+        Ana Sayfaya Dön
+      </CtaButton>
+    </PageSectionContainer>
   );
 }

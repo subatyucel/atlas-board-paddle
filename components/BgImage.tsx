@@ -1,7 +1,7 @@
 import Image from 'next/image';
 import { cn } from '@/lib/utils';
 
-interface BgImageProps {
+export interface BgImageProps {
   src?: string;
   alt?: string;
   overlayClass?: string;

@@ -18,20 +18,58 @@ const montserrat = Montserrat({
 
 export const metadata: Metadata = {
   title: {
-    default: 'Atlas Board Paddle | Sup Board Kirala',
+    default: "Atlas Board Paddle | İzmir'de Sup Board Kirala",
     template: '%s | Atlas Board Paddle',
   },
   description:
     "Sup Board kiralama hizmetimizden faydalanarak İzmir'de koyların ve ege denizinin tadını doruklarında yaşayın.",
+  keywords: [
+    'paddle board kiralama',
+    'izmir sup kiralama',
+    'şişme sörf tahtası',
+    'urla paddle board',
+    'çeşme sup',
+    'foça sup board kirala',
+    'izmir board kiralama',
+    'atlas board paddle',
+    'eggory 335',
+  ],
+  authors: [{ name: 'Atlas Board Team' }],
+  creator: 'Atlas Board',
+  manifest: '/site.webmanifest',
+
+  robots: {
+    index: true,
+    follow: true,
+    'max-video-preview': -1,
+    'max-image-preview': 'large',
+    'max-snippet': -1,
+  },
 
   openGraph: {
-    title: 'Atlas Board Paddle',
+    type: 'website',
+    locale: 'tr_TR',
+    url: 'www.atlasboardpaddle.com',
+    title: "Atlas Board Paddle | İzmir'de Sup Board Kirala",
     description:
       'Atlas Board Paddle ile ihtiyacınıza en uygun, yüksek kaliteli board modellerini ve profesyonel hizmetlerimizi keşfedin.',
-    url: 'www.atlasboardpaddle.com',
     siteName: 'Atlas Board Paddle',
-    locale: 'tr_TR',
-    type: 'website',
+    images: [
+      {
+        url: '/images/opengraph.png',
+        width: 1200,
+        height: 630,
+        alt: 'Atlas Board Paddle İzmir',
+      },
+    ],
+  },
+
+  twitter: {
+    card: 'summary_large_image',
+    title: "Atlas Board Paddle | İzmir'de SUP Board Kirala",
+    description:
+      "Sup Board kiralama hizmetimizden faydalanarak İzmir'de koyların ve ege denizinin tadını doruklarında yaşayın.",
+    images: ['/images/opengraph.png'],
   },
 };
 

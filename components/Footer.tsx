@@ -2,6 +2,7 @@ import { CONTACTS, whatsappUrl } from '@/constants/contacts';
 import { ROUTES } from '@/constants/nav-routes';
 import { MapPin, Phone } from 'lucide-react';
 import Link from 'next/link';
+import SvgIcon from './ui/svg-icon';
 
 export default function Footer() {
   const currentYear = new Date().getFullYear();
@@ -12,9 +13,7 @@ export default function Footer() {
           {/* Column 1 */}
           <div className="flex flex-col gap-4">
             <Link href="/" className="flex items-center gap-2 w-max">
-              <svg className=" h-14 w-14 fill-white">
-                <use href="/svgs/sprite.svg#logo"></use>
-              </svg>
+              <SvgIcon id="logo" className="h-14 w-14" />
             </Link>
 
             <p className="mt-2 text-sm font-light leading-relaxed text-white/60 text-balance max-w-sm">
@@ -68,9 +67,7 @@ export default function Footer() {
               </li>
 
               <li className="flex items-center gap-3">
-                <svg className="w-5 h-5 text-white/50">
-                  <use href="/svgs/sprite.svg#whatsapp"></use>
-                </svg>
+                <SvgIcon id="whatsapp" className="w-5 h-5 text-white/50" />
 
                 <Link
                   href={whatsappUrl()}
@@ -83,9 +80,7 @@ export default function Footer() {
               </li>
 
               <li className="flex items-center gap-3">
-                <svg className="w-5 h-5 text-white/50 ">
-                  <use href="/svgs/sprite.svg#instagram"></use>
-                </svg>
+                <SvgIcon className="w-5 h-5 text-white/50 " id="instagram" />
 
                 <Link
                   href={CONTACTS.instagram.url}

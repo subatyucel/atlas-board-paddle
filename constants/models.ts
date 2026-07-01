@@ -14,7 +14,7 @@ export const MODELS = [
     features: [
       'Yüksek kayma performansı',
       'Ekstra stabilite ve denge',
-      'Güçlü taşıma kapasitesi (330 lbs)',
+      'Güçlü taşıma kapasitesi (150 kg)',
       'Drop Stitch teknolojisi',
       'Kaymaz EVA ped yüzey',
       'Yoga, tur ve aile için uygun',
