@@ -18,11 +18,12 @@ const montserrat = Montserrat({
 
 export const metadata: Metadata = {
   title: {
-    default: 'Atlas Board Paddle | Sup Board Kirala',
+    default: 'Atlas Board Paddle | İzmir Sup Board Kirala',
     template: '%s | Atlas Board Paddle',
   },
   description:
     "Sup Board kiralama hizmetimizden faydalanarak İzmir'de koyların ve ege denizinin tadını doruklarında yaşayın.",
+  manifest: '/site.webmanifest',
 
   openGraph: {
     title: 'Atlas Board Paddle',
