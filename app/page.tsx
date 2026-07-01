@@ -1,7 +1,7 @@
 import BgImage from '@/components/BgImage';
 import CtaButton from '@/components/ui/cta-button';
 import SvgIcon from '@/components/ui/svg-icon';
-import { whatsappUrl } from '@/constants/contacts';
+import { CONTACTS, whatsappUrl } from '@/constants/contacts';
 
 export default function Home() {
   const jsonLd = {
@@ -11,18 +11,59 @@ export default function Home() {
     image: 'https://www.atlasboardpaddle.com/images/opengraph.png',
     '@id': 'https://www.atlasboardpaddle.com',
     url: 'https://www.atlasboardpaddle.com',
-    telephone: '+90 540 024 2909',
+    telephone: CONTACTS.phoneNumber.label,
     priceRange: '$',
     address: {
       '@type': 'PostalAddress',
       addressLocality: 'İzmir',
       addressCountry: 'TR',
     },
-    geo: {
-      '@type': 'GeoCoordinates',
-      latitude: 38.4237,
-      longitude: 27.1428,
-    },
+    areaServed: [
+      {
+        '@type': 'city',
+        name: 'İzmir',
+      },
+      {
+        '@type': 'City',
+        name: 'Urla',
+      },
+      {
+        '@type': 'City',
+        name: 'Çeşme',
+      },
+      {
+        '@type': 'City',
+        name: 'Karaburun',
+      },
+      {
+        '@type': 'City',
+        name: 'Mordoğan',
+      },
+      {
+        '@type': 'City',
+        name: 'Foça',
+      },
+      {
+        '@type': 'City',
+        name: 'Eski Foça',
+      },
+      {
+        '@type': 'City',
+        name: 'Yeni Foça',
+      },
+      {
+        '@type': 'City',
+        name: 'Alaçatı',
+      },
+      {
+        '@type': 'City',
+        name: 'Karşıyaka',
+      },
+      {
+        '@type': 'City',
+        name: 'Güzelbahçe',
+      },
+    ],
 
     openingHoursSpecification: {
       '@type': 'OpeningHoursSpecification',
