@@ -1,3 +1,5 @@
+import Link from 'next/link';
+
 export const faq = [
   {
     question: 'Daha önce hiç paddle board yapmadım, zor mu?',
@@ -6,8 +8,14 @@ export const faq = [
   },
   {
     question: 'Kiralama ücreti ne kadar?',
-    answer:
-      'Fiyatlar teslimat bölgesine ve modele göre değişiklik gösterebilmektedir. Güncel fiyatlar için iletişim kanallarımızdan bize ulaşabilirsiniz.',
+    answer: (
+      <>
+        Fiyatlar teslimat bölgesine ve modele göre değişiklik
+        gösterebilmektedir. Güncel fiyatlar için{' '}
+        <Link href="/iletisim">iletişim kanallarımızdan</Link> bize
+        ulaşabilirsiniz.
+      </>
+    ),
   },
   {
     question: 'Çocukların kullanımına uygun mu?',
