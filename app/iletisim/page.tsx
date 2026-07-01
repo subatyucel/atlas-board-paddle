@@ -5,6 +5,12 @@ import SvgIcon from '@/components/ui/svg-icon';
 import { CONTACTS, whatsappUrl } from '@/constants/contacts';
 import { Phone } from 'lucide-react';
 
+export const metadata = {
+  title: 'İletişim',
+  description:
+    "İzmir'de Paddle, SUP board kiralama, fiyatlar ve uygun rotalar hakkında bilgi almak için bizimle WhatsApp, telefon veya Instagram üzerinden anında iletişime geçin.",
+};
+
 export default function ContactPage() {
   return (
     <PageSectionContainer

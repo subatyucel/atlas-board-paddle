@@ -3,6 +3,12 @@ import PageHeader from '@/components/PageHeader';
 import PageSectionContainer from '@/components/PageSectionContainer';
 import { MODELS } from '@/constants/models';
 
+export const metadata = {
+  title: 'Board Modellerimiz',
+  description:
+    'Eggory 335 ve diğer profesyonel, askeri sınıf PVC drop-stitch teknolojisine sahip şişme sörf tahtası (SUP) modellerimizi ve teknik özelliklerini inceleyin.',
+};
+
 export default function ModelsPage() {
   return (
     <PageSectionContainer

@@ -8,6 +8,12 @@ import { faq } from '@/constants/faq';
 import PageHeader from '@/components/PageHeader';
 import PageSectionContainer from '@/components/PageSectionContainer';
 
+export const metadata = {
+  title: 'Sıkça Sorulan Sorular',
+  description:
+    'Paddle board yapması zor mu? Taşıma kapasitesi ne kadar? Can yeleği veriliyor mu? Merak ettiğiniz tüm soruların yanıtları bilgi merkezimizde.',
+};
+
 export default function FaqPage() {
   return (
     <PageSectionContainer
