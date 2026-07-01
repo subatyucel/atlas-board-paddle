@@ -25,7 +25,7 @@ export default function FaqPage() {
       />
 
       {/* Faq Accordion*/}
-      <div className="rounded-2xl border border-white/10 bg-white/5 backdrop-blur-md p-4 md:p-8">
+      <div className="rounded-2xl border border-white/10 bg-white/5 backdrop-blur-md p-4 md:p-8 w-full max-4xl">
         <Accordion type="single" collapsible className="w-full text-white">
           {faq.map((faq, index) => {
             return (
