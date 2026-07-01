@@ -18,7 +18,7 @@ export default function NotFound() {
         description="Aradığınız sayfa kaldırılmış veya hatalı bir linke tıkladınız."
       />
 
-      <CtaButton href="/">
+      <CtaButton href="/" target="_self">
         <ArrowLeft />
         Ana Sayfaya Dön
       </CtaButton>

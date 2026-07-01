@@ -7,10 +7,12 @@ export default function CtaButton({
   children,
   href,
   className,
+  target = '_blank',
 }: {
   children: ReactNode;
   href: string;
   className?: string;
+  target?: string;
 }) {
   return (
     <Button
@@ -22,7 +24,7 @@ export default function CtaButton({
         className,
       )}
     >
-      <Link href={href} target="_blank" rel="noopener noreferrer">
+      <Link href={href} target={target} rel="noopener noreferrer">
         {children}
       </Link>
     </Button>
